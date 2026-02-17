@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SAM JOE SILVANO | GenAI Engineer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        tokyo: {
+                            bg: '#0f111a',
+                            surface: '#161925',
+                            border: '#23283d',
+                            primary: '#7aa2f7',
+                            purple: '#bb9af7',
+                            cyan: '#7dcfff',
+                            text: '#a9b1d6'
+                        },
+                        day: {
+                            bg: '#fcfcfd',
+                            surface: '#ffffff',
+                            border: '#e2e8f0',
+                            primary: '#34548a',
+                            purple: '#5a4a78',
+                            text: '#475569'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .grain::before {
+            content: "";
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            opacity: 0.03;
+            pointer-events: none;
+            z-index: 9999;
+            background-image: url("https://grainy-gradients.vercel.app/noise.svg");
+        }
+        .text-gradient { @apply bg-clip-text text-transparent bg-gradient-to-br from-tokyo-primary to-tokyo-purple; }
+        .reveal { opacity: 0; transform: translateY(30px); transition: all 1s cubic-bezier(0.16, 1, 0.3, 1); }
+        .reveal.active { opacity: 1; transform: translateY(0); }
+        .bento-card { @apply rounded-3xl border border-day-border dark:border-tokyo-border bg-day-surface dark:bg-tokyo-surface transition-all duration-500 hover:shadow-2xl hover:shadow-tokyo-purple/5; }
+    </style>
+</head>
+<body class="bg-day-bg text-day-text dark:bg-tokyo-bg dark:text-tokyo-text transition-colors duration-700 font-sans grain antialiased">
+
+    <div class="fixed top-0 left-1/2 -translate-x-1/2 w-[600px] h-[300px] bg-tokyo-purple/10 blur-[120px] pointer-events-none"></div>
+
+    <nav class="fixed w-full z-50 top-0 border-b border-day-border/50 dark:border-tokyo-border/30 backdrop-blur-md bg-day-bg/60 dark:bg-tokyo-bg/60">
+        <div class="max-w-7xl mx-auto px-8 h-20 flex items-center justify-between">
+            <span class="font-extrabold text-lg tracking-widest uppercase text-day-primary dark:text-tokyo-primary">S.J.S</span>
+            <div class="flex items-center gap-4">
+                <a href="mailto:samjoe.silvano@gmail.com" class="hidden sm:block text-xs font-bold px-5 py-2.5 rounded-full border border-day-border dark:border-tokyo-border hover:bg-day-surface dark:hover:bg-tokyo-surface transition-all">GET IN TOUCH</a>
+                <button id="theme-toggle" class="p-2.5 rounded-full bg-day-surface dark:bg-tokyo-surface border border-day-border dark:border-tokyo-border shadow-sm">
+                    <i data-lucide="sun" class="block dark:hidden w-4 h-4"></i>
+                    <i data-lucide="moon" class="hidden dark:block w-4 h-4 text-tokyo-purple"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main class="max-w-7xl mx-auto px-8">
+        
+        <section class="min-h-screen flex flex-col justify-center pt-20">
+            <div class="reveal active space-y-8">
+                <div class="flex items-center gap-3">
+                    <span class="w-12 h-[1px] bg-tokyo-purple"></span>
+                    <span class="text-xs font-mono font-bold tracking-widest uppercase text-tokyo-purple">GenAI Intern @ Tata Consultancy Services</span>
+                </div>
+                <h1 class="text-7xl md:text-[10rem] font-extrabold tracking-tighter leading-[0.8]">
+                    SAM JOE<br/><span class="text-gradient">SILVANO</span>
+                </h1>
+                <div class="grid md:grid-cols-2 gap-12 mt-12 items-end">
+                    <p class="text-xl md:text-2xl text-day-text/60 dark:text-tokyo-text/60 leading-relaxed font-medium">
+                        B.Tech CSE student at SRM (9.14 CGPA), crafting <span class="text-day-text dark:text-white">Agentic AI</span> and <span class="text-day-text dark:text-white">RAG Systems</span>. Specialized in bridging the gap between raw data and actionable intelligence.
+                    </p>
+                    <div class="p-8 bento-card">
+                        <p class="text-xs font-bold opacity-40 mb-2 uppercase tracking-widest">Connect</p>
+                        <p class="text-lg font-bold italic">+91 - 9043225809</p>
+                        <div class="flex gap-4 mt-4">
+                            <a href="https://github.com/SamJoeSilvano" class="opacity-60 hover:opacity-100 hover:text-tokyo-purple"><i data-lucide="github" class="w-5 h-5"></i></a>
+                            <a href="https://linkedin.com/in/sam-joe-silvano" class="opacity-60 hover:opacity-100 hover:text-tokyo-purple"><i data-lucide="linkedin" class="w-5 h-5"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="work" class="py-32 border-t border-day-border dark:border-tokyo-border">
+            <h2 class="text-xs font-bold tracking-[0.3em] uppercase opacity-40 mb-16">Selected Experience</h2>
+            <div class="reveal">
+                <div class="group py-12 border-b border-day-border dark:border-tokyo-border flex flex-col gap-8 transition-all duration-500">
+                    <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+                        <h3 class="text-4xl font-bold group-hover:text-tokyo-purple transition-colors uppercase italic">Tata Consultancy Services</h3>
+                        <p class="font-mono text-sm uppercase tracking-widest opacity-60">MAR 2025 — APR 2025</p>
+                    </div>
+                    <div class="grid md:grid-cols-3 gap-8">
+                        <div>
+                            <p class="text-lg font-bold text-tokyo-purple mb-2">Generative AI Intern</p>
+                            <p class="text-sm opacity-50">Chennai, TN</p>
+                        </div>
+                        <div class="md:col-span-2 space-y-4">
+                            <p class="opacity-70 leading-relaxed">• Developed an intelligent chatbot using LLMs and vector databases for automated insurance query resolution.</p>
+                            <p class="opacity-70 leading-relaxed">• Engineered a data pipeline to process and structure insurance data, enhancing information retrieval accuracy.</p>
+                            <p class="opacity-70 leading-relaxed">• Built specialized AI agents for Life, Home, and Auto Insurance, incorporating contextual awareness.</p>
+                            <p class="opacity-70 leading-relaxed">• Implemented secure user authentication and interactive interfaces using OAuth 2.0 and Streamlit.</p>
+                            <p class="opacity-70 leading-relaxed">• Contributed to system architecture design, including database schema and knowledge retrieval.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-32">
+            <div class="flex justify-between items-center mb-16">
+                <h2 class="text-5xl font-extrabold tracking-tight">Recent Projects</h2>
+                <i data-lucide="terminal" class="w-12 h-12 opacity-20 text-tokyo-purple"></i>
+            </div>
+            <div class="grid md:grid-cols-2 gap-6">
+                <div class="reveal bento-card p-10 flex flex-col justify-between group">
+                    <div>
+                        <div class="flex justify-between mb-8">
+                            <i data-lucide="database" class="w-10 h-10 text-tokyo-purple"></i>
+                            <span class="font-mono text-[10px] opacity-40">RAG / LANGCHAIN</span>
+                        </div>
+                        <h3 class="text-3xl font-bold mb-4">Multi-Source Knowledge RAG</h3>
+                        <ul class="text-sm opacity-60 space-y-2 mb-8">
+                            <li>• Built end-to-end pipeline using FAISS for semantic search.</li>
+                            <li>• Enabled query matching across Wikipedia and arXiv.</li>
+                            <li>• Used LangChain agents for automated source selection.</li>
+                        </ul>
+                    </div>
+                    <div class="flex justify-between items-center">
+                        <span class="text-[10px] font-bold tracking-widest">FAISS / OPENAI</span>
+                        <a href="https://github.com/SamJoeSilvano" class="w-10 h-10 rounded-full border border-day-border dark:border-tokyo-border flex items-center justify-center hover:bg-tokyo-purple hover:text-tokyo-bg transition-all"><i data-lucide="github" class="w-4 h-4"></i></a>
+                    </div>
+                </div>
+                <div class="reveal bento-card p-10 flex flex-col justify-between group">
+                    <div>
+                        <div class="flex justify-between mb-8">
+                            <i data-lucide="wind" class="w-10 h-10 text-tokyo-cyan"></i>
+                            <span class="font-mono text-[10px] opacity-40">ETL / PIPELINES</span>
+                        </div>
+                        <h3 class="text-3xl font-bold mb-4">Automated Weather ETL</h3>
+                        <ul class="text-sm opacity-60 space-y-2 mb-8">
+                            <li>• Airflow pipeline extracting data from Open-Meteo API.</li>
+                            <li>• Optimized workflows using HttpHook and PostgresHook.</li>
+                            <li>• Containerized with Docker for seamless orchestration.</li>
+                        </ul>
+                    </div>
+                    <div class="flex justify-between items-center">
+                        <span class="text-[10px] font-bold tracking-widest">AIRFLOW / DOCKER</span>
+                        <a href="https://github.com/SamJoeSilvano" class="w-10 h-10 rounded-full border border-day-border dark:border-tokyo-border flex items-center justify-center hover:bg-tokyo-cyan hover:text-tokyo-bg transition-all"><i data-lucide="github" class="w-4 h-4"></i></a>
+                    </div>
+                </div>
+                <div class="reveal bento-card p-10 flex flex-col justify-between group">
+                    <div>
+                        <i data-lucide="line-chart" class="w-10 h-10 mb-8 text-tokyo-primary"></i>
+                        <h3 class="text-3xl font-bold mb-4">ML Student Performance</h3>
+                        <p class="text-sm opacity-60 mb-6">Flask web app trained on student exam data achieving an R² score of 0.879 for personalized strategy support.</p>
+                    </div>
+                    <div class="flex justify-between items-center">
+                        <span class="text-[10px] font-bold tracking-widest">SKLEARN / FLASK</span>
+                        <a href="https://github.com/SamJoeSilvano" class="w-10 h-10 rounded-full border border-day-border dark:border-tokyo-border flex items-center justify-center hover:bg-tokyo-primary transition-all"><i data-lucide="github" class="w-4 h-4"></i></a>
+                    </div>
+                </div>
+                <div class="reveal bento-card p-10 flex flex-col justify-between group">
+                    <div>
+                        <i data-lucide="pie-chart" class="w-10 h-10 mb-8 text-tokyo-purple"></i>
+                        <h3 class="text-3xl font-bold mb-4">Sales Dashboard</h3>
+                        <p class="text-sm opacity-60 mb-6">4-page interactive Power BI dashboard visualizing revenue, profit, and trends across countries (2020-2022).</p>
+                    </div>
+                    <div class="flex justify-between items-center">
+                        <span class="text-[10px] font-bold tracking-widest">POWER BI / DATA ANALYSIS</span>
+                        <a href="#" class="w-10 h-10 rounded-full border border-day-border dark:border-tokyo-border flex items-center justify-center hover:bg-tokyo-purple transition-all"><i data-lucide="bar-chart" class="w-4 h-4"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-32 border-t border-day-border dark:border-tokyo-border">
+            <h2 class="text-xs font-bold tracking-[0.3em] uppercase opacity-40 mb-16">Technical Arsenal</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12">
+                <div class="reveal">
+                    <h4 class="font-bold mb-6 text-tokyo-purple uppercase tracking-widest text-xs">LLMs & Agentic AI</h4>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1 bg-tokyo-surface border border-tokyo-border rounded text-xs">LangChain</span>
+                        <span class="px-3 py-1 bg-tokyo-surface border border-tokyo-border rounded text-xs">LangGraph</span>
+                        <span class="px-3 py-1 bg-tokyo-surface border border-tokyo-border rounded text-xs">Agno</span>
+                        <span class="px-3 py-1 bg-tokyo-surface border border-tokyo-border rounded text-xs">OpenAI/Gemini</span>
+                        <span class="px-3 py-1 bg-tokyo-surface border border-tokyo-border rounded text-xs">Ollama/Groq</span>
+                        <span class="px-3 py-1 bg-tokyo-surface border border-tokyo-border rounded text-xs">Streamlit</span>
+                    </div>
+                </div>
+                <div class="reveal">
+                    <h4 class="font-bold mb-6 text-tokyo-cyan uppercase tracking-widest text-xs">Databases & Infrastructure</h4>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1 bg-tokyo-surface border border-tokyo-border rounded text-xs">PostgreSQL</span>
+                        <span class="px-3 py-1 bg-tokyo-surface border border-tokyo-border rounded text-xs">MongoDB/Neo4j</span>
+                        <span class="px-3 py-1 bg-tokyo-surface border border-tokyo-border rounded text-xs">FAISS/Pinecone</span>
+                        <span class="px-3 py-1 bg-tokyo-surface border border-tokyo-border rounded text-xs">Milvus/Chroma</span>
+                        <span class="px-3 py-1 bg-tokyo-surface border border-tokyo-border rounded text-xs">Docker/Airflow</span>
+                    </div>
+                </div>
+                <div class="reveal">
+                    <h4 class="font-bold mb-6 text-tokyo-primary uppercase tracking-widest text-xs">Core Engineering</h4>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1 bg-tokyo-surface border border-tokyo-border rounded text-xs">Python/SQL/Java</span>
+                        <span class="px-3 py-1 bg-tokyo-surface border border-tokyo-border rounded text-xs">PyTorch</span>
+                        <span class="px-3 py-1 bg-tokyo-surface border border-tokyo-border rounded text-xs">Scikit-learn</span>
+                        <span class="px-3 py-1 bg-tokyo-surface border border-tokyo-border rounded text-xs">AWS/Power BI</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-32 border-t border-day-border dark:border-tokyo-border">
+            <div class="grid md:grid-cols-2 gap-16">
+                <div class="reveal">
+                    <h2 class="text-xs font-bold tracking-[0.3em] uppercase opacity-40 mb-12">Education</h2>
+                    <div class="p-8 bento-card">
+                        <h3 class="text-2xl font-bold mb-2">B.Tech Computer Science</h3>
+                        <p class="text-tokyo-purple font-medium mb-4">SRM Institute of Science and Technology</p>
+                        <p class="text-sm opacity-60">2021 – 2025 • CGPA: 9.14/10</p>
+                    </div>
+                </div>
+                <div class="reveal">
+                    <h2 class="text-xs font-bold tracking-[0.3em] uppercase opacity-40 mb-12">Certifications</h2>
+                    <ul class="space-y-4">
+                        <li class="flex justify-between items-center border-b border-day-border dark:border-tokyo-border pb-4">
+                            <span class="font-bold italic">GenAI & NLP Bootcamp</span>
+                            <span class="text-[10px] opacity-40 font-mono">KRISH NAIK</span>
+                        </li>
+                        <li class="flex justify-between items-center border-b border-day-border dark:border-tokyo-border pb-4">
+                            <span class="font-bold italic">MLOps & Deployment</span>
+                            <span class="text-[10px] opacity-40 font-mono">UDEMY</span>
+                        </li>
+                        <li class="flex justify-between items-center border-b border-day-border dark:border-tokyo-border pb-4">
+                            <span class="font-bold italic">NoSQL & MySQL with Python</span>
+                            <span class="text-[10px] opacity-40 font-mono">MSME</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <footer class="py-20 text-center">
+            <h2 class="text-[12vw] font-black opacity-[0.03] select-none leading-none mb-[-2vw]">SAM JOE SILVANO</h2>
+            <div class="flex flex-col md:flex-row items-center justify-between gap-8 pt-20 border-t border-day-border dark:border-tokyo-border">
+                <p class="text-sm font-medium opacity-40 italic">Built for the next generation of AI.</p>
+                <p class="text-sm font-bold tracking-widest">CHENNAI, INDIA</p>
+            </div>
+        </footer>
+    </main>
+
+    <script>
+        lucide.createIcons();
+        const themeToggle = document.getElementById('theme-toggle');
+        const html = document.documentElement;
+        if (localStorage.theme === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            html.classList.add('dark');
+        }
+        themeToggle.addEventListener('click', () => {
+            html.classList.toggle('dark');
+            localStorage.theme = html.classList.contains('dark') ? 'dark' : 'light';
+        });
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => { if (entry.isIntersecting) entry.target.classList.add('active'); });
+        }, { threshold: 0.1 });
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+    </script>
+</body>
+</html>
